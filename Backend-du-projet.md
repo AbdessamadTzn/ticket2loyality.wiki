@@ -62,7 +62,7 @@
 
 * Explication de la récupération des données personnalisées selon le user_id JWT.
 
-## API Backend (FastAPI) : 
+## API Backend (FastAPI) 
 
 * Liste complète des endpoints disponibles et leurs fonctions.
 
